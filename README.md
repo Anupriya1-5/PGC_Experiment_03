@@ -46,7 +46,3 @@ See the [performance analysis](results/performance_analysis.md) and [32 benchmar
 | 04 | [Second benchmark and overlapping tail of the first](results/screenshots/04_comparison_run_2.jpeg) |
 
 The captured comparison was built with `gcc -O0 compare_sync.c -fopenmp -o compare_sync` and run with `./compare_sync`. The original C source and terminal log files were unavailable for publication.
-
-**Author** · Parth Karpe
-
-**Course** · Parallel and GPU Computing Laboratory
